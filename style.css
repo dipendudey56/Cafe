@@ -1,0 +1,229 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  font-size: 30px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  padding: 10px 20px;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+header {
+font-size: 30px;
+  background-color: #a06b48;
+  color: white;
+  padding: 30px 50px;
+  text-align: center;
+}
+
+header h1{
+    font-size: 120px;
+}
+
+
+/* Navbar */
+nav {
+    font-size: 40px;
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  padding: 1px 20px;
+  color: white;
+  position: sticky;
+
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 150px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+}
+
+
+
+nav ul li a:hover {
+  background: #deb887;
+  border-radius: 5px;
+  padding: 5px 10px;
+}
+
+
+
+/* Menu Section */
+#menu h2 {
+   
+  margin-bottom: 20px;
+}
+
+#menu h3{
+    font-size: 30px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  padding: 0 20px;
+  transition: transform 0.3s;
+}
+
+.menu-item {
+    font-size: 30px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  cursor: pointer;
+}
+
+.menu-item img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.menu-item h3 {
+  margin-top: 10px;
+  font-size: 1.2rem;
+}
+
+.menu-item p {
+  color: #888;
+}
+
+.menu-item:hover {
+  transform: scale(1.05);
+}
+
+/* Gallery Section */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+  cursor: pointer;
+}
+
+.gallery-grid img {
+    padding: 25px 2px;
+    height: 500px;
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+
+/* Reservation Form */
+form {
+  max-width: 900px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.1);
+}
+
+form label {
+  font-size: 24px;
+  text-align: left;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+
+form input,
+form button {
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-family: 'Segoe UI', sans-serif;
+  font-size: 30px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+
+
+form input:focus {
+  box-shadow: 0 0 5px rgba(139, 69, 19, 0.5);
+  outline: none;
+}
+
+form button {
+  background-color: #ad622d;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 40px;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+form button:hover {
+  background-color: #a0522d;
+  transform: scale(1.02);
+}
+
+#confirmation {
+  text-align: center;
+  color: green;
+  font-size: 30px;
+  font-weight: bold;
+  margin-top: 20px;
+  display: none; 
+}
+
+
+/* Testimonials */
+.testimonial {
+    font-size: 30px;
+  max-width: 600px;
+  margin: 0 auto 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.testimonial p {
+  font-style: italic;
+}
+
+
+
+/* Footer */
+footer {
+  background-color: #222;
+  color: #eee;
+  padding: 20px 40px;
+  text-align: center;
+}
+
+

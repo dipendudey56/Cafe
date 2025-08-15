@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Free Time Café</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js"></script>
+  <link rel="icon"  href="Pic/Free Time Café.png" />
+</head>
+<body>
+  <header>
+    
+    <h1>Free Time Café</h1>
+    <p>Tarapith, Birbhum, west Bengal</p>
+    <p>📞 +91 45326 45796 | 📧 freetime247@gmail.com | 🌐 www.freetimecafe.com</p>
+
+
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reservation">Reservations</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Menu Section -->
+  <section id="menu" class="section">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item"><h3>Espresso</h3><p>₹120</p></div>
+      <div class="menu-item"><h3>Cappuccino</h3><p>₹150</p></div>
+      <div class="menu-item"><h3>Veg Sandwich</h3><p>₹100</p></div>
+      <div class="menu-item"><h3>Chicken Sandwich</h3><p>₹150</p></div>
+      <div class="menu-item"><h3>Pasta</h3><p>₹180</p></div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="Pic/Esoresso.jpg" alt="Dish 1"/>
+      <img src="Pic/NESCAFÉ Cappuccino.webp" alt="Dish 2"/>
+      <img src="Pic/veg_Sandwich.webp" alt="Dish 3"/>
+      <img src="Pic/Chicken-Sandwich.jpg" alt="Dish 4"/>
+      <img src="Pic/pasta.png" alt="Dish 5"/>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section id="reservation" class="section">
+    <h2>Make a Reservation</h2>
+    <form id="reservationForm">
+  <label for="res-name">Name</label>
+  <input id="res-name" type="text" name="name" placeholder="Your Name" required />
+
+  <label for="res-email">Email</label>
+  <input id="res-email" type="email" name="email" placeholder="Email" required />
+
+  <label for="res-date">Date</label>
+  <input id="res-date" type="date" name="date" required />
+
+  <label for="res-time">Time</label>
+  <input id="res-time" type="time" name="time" required />
+
+  <label for="res-guests">Number of Guests</label>
+  <input id="res-guests" type="number" name="guests" placeholder="Guests" required min="1" />
+
+
+  <button type="submit">Reserve Now</button>
+</form>
+
+  </section>
+  <p id="confirmation" style="display:none; color: green;"></p>
+
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="section">
+    <h2>Customer Reviews</h2>
+    <div class="testimonial">
+      <p>"Amazing ambiance and delicious food!" - Monojit Dutta</p>
+    </div>
+    <div class="testimonial">
+      <p>"Best café in town for coffee lovers!" - Priya Verma</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Free Time Café | Designed by Dipendu Dey</p>
+  </footer>
+
+ 
+</body>
+</html>
